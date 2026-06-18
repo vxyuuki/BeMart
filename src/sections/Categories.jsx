@@ -3,18 +3,18 @@ import { FaFemale, FaMale, FaGem, FaGraduationCap, FaBook, FaBookOpen, FaCampgro
 
 const categoryTiles = [
     {
-        title: "FORMAL GIRL",
+        title: "SERAGAM PUTRI",
         subtitle: "Rok, kemeja, dasi, dan atribut harian",
         icon: FaFemale,
-        bgText: "GIRL",
+        bgText: "PUTRI",
         image: "/images/categories/formal_girl.png",
         className: "lg:row-span-1",
     },
     {
-        title: "FORMAL BOY",
+        title: "SERAGAM PUTRA",
         subtitle: "Kemeja, celana, topi, dan perlengkapan sekolah",
         icon: FaMale,
-        bgText: "BOY",
+        bgText: "PUTRA",
         image: "/images/categories/formal_boy.png",
         className: "lg:row-span-1",
     },

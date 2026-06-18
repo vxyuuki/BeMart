@@ -4,7 +4,7 @@ import { FaWhatsapp } from "react-icons/fa";
 import { HiOutlineMenuAlt3, HiOutlineX } from "react-icons/hi";
 
 const navLinks = [
-    { label: "Home", href: "#home" },
+    { label: "Beranda", href: "#home" },
     { label: "Produk", href: "#products" },
     { label: "Testimoni", href: "#testimonials" },
     { label: "FAQ", href: "#faq" },

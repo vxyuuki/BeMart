@@ -101,7 +101,7 @@ function Hero() {
                         style={{ y: verticalY }}
                         className="text-white font-extrabold text-[clamp(2rem,4vw,3.5rem)] tracking-[0.2em] opacity-90 drop-shadow-lg"
                     >
-                        FOR SCHOOL
+                        UNTUK SEKOLAH
                     </motion.h2>
                     <motion.p
                         initial={{ opacity: 0, y: 20 }}

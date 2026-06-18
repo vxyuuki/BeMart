@@ -29,7 +29,7 @@ function TrendingProducts() {
                     >
                         <p className="text-white/60 text-sm mb-4 font-medium flex items-center gap-3">
                             <span className="h-px w-8 bg-white/60" />
-                            Our Trending Product
+                            Produk Terpopuler Kami
                         </p>
 
                         <h2 className="text-white text-4xl sm:text-5xl font-semibold leading-tight">
